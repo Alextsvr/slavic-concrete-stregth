@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & artifacts
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+catboost_info/
+
+# Logs
+logs/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.python-version
+
+# IDE
+.idea/
+.vscode/
